@@ -1,6 +1,4 @@
-# version: 3.0.0
+# version: 1.0.1
 
 changelog:
-- Belade Script für alle Fahrzeuge und Paletten hinzugefügt
-- Tablet und Scanner für den optimalen Bestellprozess
-- Inklusive Kunden Smartphone-App, um Bestellungen aufzugeben und Lieferungen zu verfolgen
+- Hotkey Fix für Handarbeiten, z.B. Öl abstreuen 
